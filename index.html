@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopMate - Professional Web App</title>
+ 
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>ShopMate</h1>
+  <nav>
+    <ul>
+      <li><a onclick="showSection('home')">Home</a></li>
+      <li><a onclick="showSection('login')">Login</a></li>
+      <li><a onclick="showSection('cart')">Cart</a></li>
+      <li><a onclick="showSection('contact')">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Home Section -->
+ <section id="home" class="active">
+  <div class="hero">
+    <h2>Welcome to ShopMate</h2>
+    <p>Discover exclusive products with amazing deals!</p>
+    <button class="btn" onclick="showSection('cart')">View Cart</button>
+  </div>
+  <div class="product-grid">
+    <!-- 15 Product Cards -->
+    <div class="product-card">
+      <img src="https://images.squarespace-cdn.com/content/v1/5c78138211f784469d4817df/1680136501537-G2PBQFY2ZR3CW1PQYAN4/5DAA3CFB-4D8D-4653-AD91-0825010ADB43.jpeg" alt="Product 1">
+      <h3>Product 1</h3>
+      <p class="price">$799.99</p>
+      <button class="btn add-to-cart" data-name="Product 1" data-price="799.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://www.zdnet.com/a/img/resize/5b74816409be05bc5d919cc8222c876b1db3ac7c/2022/09/22/92cbda52-2e51-4e62-99b2-eca84b7e6d92/airpods-pro-2022.jpg?auto=webp&fit=crop&height=1200&width=1200" alt="Product 2">
+      <h3>Product 2</h3>
+      <p class="price">$1059.99</p>
+      <button class="btn add-to-cart" data-name="Product 2" data-price="1059.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.KDqAQepUO-N2xs8cO-SdkAAAAA?pid=Api&P=0&h=180" alt="Product 3">
+      <h3>Product 3</h3>
+      <p class="price">$239.99</p>
+      <button class="btn add-to-cart" data-name="Product 3" data-price="239.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.tD_FfpjAD5s9xeGMfUvZ2gHaHa?pid=Api&P=0&h=180"
+      <p class="price">$47,229.99</p>
+      <button class="btn add-to-cart" data-name="Product 4" data-price="47,229.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/71JFpHQwENL._AC_SY200_.jpg" alt="Product 5">
+      <h3>Product 5</h3>
+      <p class="price">$469.99</p>
+      <button class="btn add-to-cart" data-name="Product 5" data-price="469.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://images-eu.ssl-images-amazon.com/images/I/71zfChEj3HL._AC_UL165_SR165,165_.jpg" alt="Product 6">
+      <h3>Product 6</h3>
+      <p class="price">$179.99</p>
+      <button class="btn add-to-cart" data-name="Product 6" data-price="179.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://tse3.mm.bing.net/th?id=OIF.hoApDOxl77d4orbIp%2f6o6Q&pid=Api&P=0&h=180" alt="Product 7">
+      <h3>Product 7</h3>
+      <p class="price">$134.99</p>
+      <button class="btn add-to-cart" data-name="Product 7" data-price="134.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.FZ5mnplhUcISOaMFhgy-sQHaHa?pid=Api&P=0&h=180" alt="Product 8">
+      <h3>Product 8</h3>
+      <p class="price">$544.99</p>
+      <button class="btn add-to-cart" data-name="Product 8" data-price="544.99">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.1YfPTLwZCFJN2fD3lIyiewHaD-?pid=Api&P=0&h=180" alt="Product 9">
+      <h3>Product 9</h3>
+      <p class="price">$854.99</p>
+      <button class="btn add-to-cart" data-name="Product 9" data-price="854.99">Add to Cart</button>
+    </div>
+    
+</section>
+
+<!-- Login Section -->
+<section id="login">
+  <form id="login-form">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button type="submit" class="btn">Login</button>
+  </form>
+</section>
+
+<!-- Cart Section -->
+<section id="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"><p>No items in cart.</p></div>
+  <div id="cart-total"><p>Total: $0.00</p></div>
+  <button id="checkout-btn" class="btn">Proceed to Payment</button>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <form id="contact-form">
+    <h2>Contact Us</h2>
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email-contact" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 ShopMate. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
